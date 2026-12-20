@@ -47,6 +47,9 @@ turn this off in **Settings → General → Keep running in the background**.
 On Windows, in `%APPDATA%\app.veloramail.desktop`; on Linux, in `~/.local/share/app.veloramail.desktop`. Everything
 there is encrypted.
 
+### Linux: how do I install it from the terminal?
+See [INSTALL-LINUX.md](INSTALL-LINUX.md) for commands for Ubuntu/Debian, Fedora/RHEL, openSUSE and the AppImage.
+
 ### Linux: Velora asks for a master password at the first start
 Velora keeps its database key in the system keyring (GNOME Keyring, KWallet or another Secret Service). If none is
 running, it asks for a master password instead. Install and unlock a keyring to open Velora without one.

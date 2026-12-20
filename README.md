@@ -28,7 +28,9 @@ On Linux:
 - `.rpm`: run `sudo dnf install ./Velora*.rpm` (on openSUSE, `sudo zypper install ./Velora*.rpm`).
 - AppImage: make the file executable (`chmod +x Velora*.AppImage`) and run it.
 
-Velora needs a keyring service such as GNOME Keyring or KWallet. Without one, it asks for a master password. Velora updates by installing a newer release over the old one; your
+Velora needs a keyring service such as GNOME Keyring or KWallet. Without one, it asks for a master password.
+
+Step-by-step terminal commands for every distribution are in **[INSTALL-LINUX.md](INSTALL-LINUX.md)**. Velora updates by installing a newer release over the old one; your
 mail, accounts and settings are kept.
 
 > **"Windows protected your PC".** The installer is not code-signed yet, so Windows SmartScreen may warn about an
