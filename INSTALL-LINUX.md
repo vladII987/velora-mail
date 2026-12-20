@@ -20,7 +20,7 @@ BASE="https://github.com/vladII987/velora-mail/releases/download/v$VERSION"
 echo "Velora Mail $VERSION"
 ```
 
-Or pick a version yourself: `VERSION=1.0.0` and then the same `BASE=` line.
+Or pick a version yourself: `VERSION=1.0.1` and then the same `BASE=` line.
 
 Run the commands of one section below in the same terminal, so `VERSION` and `BASE` are still set.
 

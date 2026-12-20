@@ -4,6 +4,26 @@ All notable changes to Velora Mail are listed here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and Velora Mail uses
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.1] - 2026-12-20
+
+### Fixed
+- Velora no longer freezes when removing an account, connecting or disconnecting a calendar, or switching an
+  account to a password.
+- Removing an account also removes its sign-ins and search entries, all or nothing.
+- Start-up never creates a new key over existing encrypted data. A keychain that doesn't answer or a busy data file
+  offers *Try again*; *Start over* keeps the old files in a backup folder, readable with their key.
+- The master password is turned on or off only after checking that the key opens your data.
+- Conversations show their newest message, with flags from all of their messages.
+- Actions on several conversations no longer mark mail as read or touch other folders.
+- Drafts are no longer lost on Close or after a failed send, no longer duplicated, and replacing or discarding one
+  never affects another message.
+- A move that can't be queued for the server isn't applied locally either.
+- A late token renewal can't bring back a removed account's sign-in; a failed password change leaves the account as
+  it was.
+
+### Changed
+- A one-time cleanup at the first start removes sign-ins of removed accounts and search entries of deleted messages.
+
 ## [1.0.0] - 2026-12-20
 
 First public release.
