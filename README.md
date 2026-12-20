@@ -1,32 +1,85 @@
 <div align="center">
   <img src="velora.png" width="88" height="88" alt="">
   <h1>Velora Mail</h1>
-  <p>Desktop email and calendar for Gmail, Outlook and IMAP accounts.</p>
+  <p>A fast, private desktop email client with a meeting calendar, for Gmail, Outlook and IMAP accounts.</p>
   <p><strong>Free for personal and business use</strong></p>
-  <p><a href="https://github.com/vladII987/velora-mail/releases">Releases</a> · <a href="PRIVACY.md">Privacy</a> · <a href="SECURITY.md">Security</a> · <a href="LICENSE">License</a></p>
+  <p><a href="https://github.com/vladII987/velora-mail/releases/latest">Download</a> · <a href="PRIVACY.md">Privacy</a> · <a href="SECURITY.md">Security</a> · <a href="SUPPORT.md">Support</a> · <a href="LICENSE">License</a></p>
 </div>
 
-## Downloads
+Your mail stays on your computer, encrypted, and Velora runs no servers of its own. The application is closed
+source: this repository holds its downloads and documentation, and GitHub's automatic "Source code" archives
+contain only these documents.
 
-The first public release is in preparation. No installers are available here yet. When a release is ready, open [Releases](https://github.com/vladII987/velora-mail/releases) and choose the installer for your operating system under **Assets**.
+## Download
 
-GitHub’s automatic “Source code” archives contain the public documentation and artwork only. Velora Mail is a closed-source application.
+Get the latest installer from **[Releases](https://github.com/vladII987/velora-mail/releases/latest)**:
 
-## What you can do with Velora
+| Platform | File |
+|---|---|
+| Windows 10 / 11 (64-bit) | `Velora Mail_<version>_x64-setup.exe` |
 
-- **Manage several inboxes.** Read conversations, search downloaded messages and organize incoming mail with rules.
-- **Schedule meetings.** Respond to invitations, connect a Google or Microsoft calendar, and set reminders.
-- **Write and sign mail.** Format messages, add a signature and use OpenPGP to encrypt messages for recipients whose keys you have accepted.
-- **Control remote images.** External pictures in the message reader stay blocked until you choose to load them.
+Run the installer and follow the steps. Velora updates by installing a newer release over the old one; your
+mail, accounts and settings are kept.
 
-Velora connects directly to your providers. Downloaded mail and calendar data are stored on your device. **The local database is not encrypted by Velora.** Read [how your data is handled](PRIVACY.md) before connecting an account.
+> **"Windows protected your PC".** The installer is not code-signed yet, so Windows SmartScreen may warn about an
+> unknown publisher. Choose **More info → Run anyway**. Download it only from this page.
 
-## Help and feedback
+## Features
 
-[Open an issue](https://github.com/vladII987/velora-mail/issues/new) for a bug or a feature request. Include the app version, operating system and steps using example data. Keep account details, private messages and logs out of public issues.
+- **Mail.** Any IMAP/SMTP account, plus **Sign in with Google** and **Sign in with Microsoft**
+  (Gmail, Outlook.com, Hotmail, Microsoft 365).
+  - All inboxes in one list, conversations, fast full-text search, folders and subfolders, rules and signatures.
+  - Rich text editing and drafts.
+- **Privacy first.** Remote images are blocked until you allow them. Mail is shown in an isolated, script-free
+  view, and links open in your browser.
+- **OpenPGP.** Read and send encrypted, signed mail that works with Thunderbird and other OpenPGP apps, with key
+  management built in.
+- **Meeting calendar.**
+  - Each account has its own calendar: Google Calendar, the Outlook/Microsoft 365 calendar, or meeting
+    invitations from mail. Accept, Tentative or Decline from the message.
+  - Create **meetings** (with a Google Meet or Teams link) and **events**, and import calendars from
+    Thunderbird or `.ics` files.
+- **Reminders** above the clock, with Join, Dismiss and Snooze, Outlook-style. Velora keeps running in the tray.
+- **Encrypted storage.**
+  - Everything Velora stores is encrypted with AES-256 (SQLCipher): mail, the search index, contacts, the
+    calendar and sign-ins.
+  - An optional **master password** locks it all, with an automatic lock.
 
-For a security or privacy concern, [report it privately](SECURITY.md).
+## Getting started
 
-## Licensing and acquisition
+1. Start Velora Mail and choose **Add account**.
+2. For Gmail or Outlook/Hotmail, use **Sign in with Google** or **Sign in with Microsoft**. For other providers,
+   enter your address and password (or app password) and Velora fills in the server settings it knows.
+3. Optional:
+   - **Settings → Calendar → Connect calendar** for Google or Microsoft calendars.
+   - **Settings → Privacy & Security** for a master password.
 
-Individuals and organizations may use Velora Mail free of charge under the [license terms](LICENSE). For redistribution, licensing, partnerships or acquisition inquiries, contact [vlada87ilic@hotmail.com](mailto:vlada87ilic@hotmail.com).
+Help with common questions (SmartScreen, the Google "unverified app" screen, enabling IMAP in Outlook) is in
+[SUPPORT.md](SUPPORT.md).
+
+## Privacy and security
+
+- Velora Mail talks only to your mail providers, and to Google or Microsoft when you sign in or connect a
+  calendar.
+- There is no Velora server, no telemetry and no advertising.
+- Mail, sign-ins and settings are stored on your computer in an encrypted database.
+
+The details are in the [Privacy Policy](PRIVACY.md). To report a vulnerability, see [SECURITY.md](SECURITY.md).
+
+## License
+
+Velora Mail is **free for personal and commercial use** under the [Velora Mail License](LICENSE). It is not
+open source: modifying it, reverse engineering it or redistributing it is not allowed.
+
+Commercial licenses, white-label versions and acquisition of the software are available by agreement: contact
+**vlada87ilic@hotmail.com**.
+
+Velora Mail includes open-source components; see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+
+## Changes
+
+See [CHANGELOG.md](CHANGELOG.md).
+
+---
+
+© 2026 Vladimir Ilic. All rights reserved.

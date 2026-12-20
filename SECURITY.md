@@ -1,14 +1,47 @@
-# Reporting a security or privacy issue
+# Security Policy
 
-Email [vlada87ilic@hotmail.com](mailto:vlada87ilic@hotmail.com?subject=Velora%20Mail%20security%20report) with the subject **Velora Mail security report**. Please keep the report out of public issues.
+## Supported versions
 
-Include the app version, operating system, what you observed and the possible impact. Use a test account and fictional data when describing the steps.
+Only the latest release of Velora Mail gets security fixes. Please update to the newest version from
+[Releases](https://github.com/vladII987/velora-mail/releases/latest) before reporting.
 
-Do not send passwords, sign-in codes, access tokens, private keys, mailbox databases, real messages or unredacted logs. If a sensitive attachment is necessary, ask to arrange a secure transfer first.
+| Version | Supported |
+|---|---|
+| Latest release | ✅ |
+| Older releases | ❌ |
 
-## Protect your data
+## Reporting a vulnerability
 
-- Download installers from the [official releases page](https://github.com/vladII987/velora-mail/releases).
-- Use device encryption, a screen lock and encrypted backups. The local mail and calendar database is unencrypted.
-- Verify a contact’s OpenPGP key fingerprint through a trusted channel before accepting it. Keep a protected backup of your private key.
-- Check meeting links and organizer addresses before joining or responding.
+**Please do not report security problems in public issues.**
+
+Email **vlada87ilic@hotmail.com** with the subject `Velora Mail security`, and include:
+- the Velora Mail version and your operating system;
+- what the problem is and what an attacker could do with it;
+- the steps to reproduce it, or a proof of concept (for example a sample message that triggers it);
+- whether you would like to be credited, and under what name.
+
+What happens next:
+- We confirm receipt within **3 working days**.
+- We keep you informed while we investigate. We aim to release a fix for confirmed serious issues within
+  **30 days**.
+- We credit you in the release notes, if you want, once the fix is out.
+
+Please give us reasonable time to fix the problem before you disclose it publicly, and don't access, change or
+delete other people's data while you research.
+
+## Scope
+
+In scope:
+- the Velora Mail desktop app and its installer: mail rendering, attachment handling, OpenPGP, the encrypted
+  storage and the master password, sign-in and calendar features, and updates;
+- the documents in this repository.
+
+Out of scope:
+- vulnerabilities in third-party services, such as Gmail, Outlook.com and your mail server;
+- attacks that need an already compromised computer or administrator access;
+- social engineering.
+
+## How Velora protects your data
+
+The [Privacy Policy](PRIVACY.md) describes the protections, including encrypted local storage (SQLCipher, AES-256),
+the optional master password with automatic lock, blocking of remote content, and isolated mail rendering.

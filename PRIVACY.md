@@ -1,30 +1,94 @@
-# How Velora Mail handles your data
+# Velora Mail Privacy Policy
 
-## Accounts and providers
+Effective 20 December 2026 · Applies to Velora Mail 1.0.0 and later
 
-Velora Mail is a desktop client. It connects directly to your email provider to read, send and organize messages. The app does not route your mailbox through a Velora mail server.
+Velora Mail ("Velora", "the app") is a desktop email and calendar client made by Vladimir Ilic ("we"). This policy
+explains what data the app handles, where it goes, and how it's protected.
 
-Google and Microsoft sign-in uses your browser. Connecting a calendar requests separate permission to read and manage events. Calendar features may send invitations, participant details, meeting notes and responses through your provider or by email. Treat the description and attendee list of a meeting as shared information.
+**In short:**
+- Velora runs on your computer and has no servers of its own.
+- Your mail, calendar and sign-ins never come to us.
+- They are stored encrypted on your device, and they leave it only to go to the mail and calendar providers you
+  choose.
 
-## Data on your computer
+## 1. Data the app handles
 
-- Downloaded mail, message previews, search indexes, contacts, settings and calendar data are kept in a local database. This can include meeting links, locations and participant details. **Velora does not encrypt this database.**
-- Passwords and long-lived sign-in tokens use the operating system’s credential store. OpenPGP private keys are kept in an encrypted vault with its key in the system credential store.
-- Saved attachments and key backups remain in the locations you choose. Notifications and reminders may reveal sender names, subjects or meeting details on screen.
-- Importing calendars from Thunderbird or an iCalendar file adds events to the local database.
+| Data | Why | Where it's kept |
+|---|---|---|
+| Email messages, folders and attachments list | To show, search and organize your mail | Your device, encrypted database |
+| Search index of your mail | Fast search | Your device, encrypted database |
+| Contacts (addresses you wrote to or received from) | Address suggestions | Your device, encrypted database |
+| Calendar events (title, time, place, meeting link, organizer, attendees, notes) | Calendar, agenda and reminders | Your device, encrypted database |
+| Account settings, signatures and rules | So the app works the way you set it up | Your device, encrypted database |
+| Mail passwords and Google/Microsoft sign-in tokens | To connect to your accounts | Your device, encrypted database |
+| OpenPGP keys | Encrypted and signed mail | Your device, encrypted key store |
 
-## When information leaves your device
+Attachments are downloaded from your mail server when you open or save them; they are not stored by the app.
 
-Mail and calendar operations exchange data with your providers and the recipients you choose. Ordinary drafts may sync to your mail server before you send a message. Turning on OpenPGP later cannot undo earlier uploads. OpenPGP does not hide the subject or recipient addresses. Calendar responses may be sent without OpenPGP even when an invitation arrived encrypted.
+## 2. Where data goes
 
-The reader blocks remote images by default. Choosing to show images can load them for the conversation and reveal your IP address and viewing time to the image host. Online images in signatures may also contact external servers.
+Velora connects only to:
 
-## Removing an account
+- **Your mail providers' servers (IMAP and SMTP)**, to fetch and send mail.
+- **Google**, when you use *Sign in with Google* or connect a Google calendar.
+  - Sign-in goes through Google's own page in your browser.
+  - Scopes requested: `https://mail.google.com/` (mail), `https://www.googleapis.com/auth/calendar.events`
+    (calendar, only after you choose *Connect calendar*), and `openid email profile`.
+- **Microsoft**, when you use *Sign in with Microsoft* or connect a Microsoft calendar.
+  - Scopes requested: `IMAP.AccessAsUser.All`, `SMTP.Send` (mail), `Calendars.ReadWrite` on Microsoft Graph
+    (calendar, only after you choose *Connect calendar*), and `offline_access openid email profile`.
+- **The recipients you send mail to**, and meeting attendees when you answer or send invitations.
+- **Remote images in messages**, only when you choose *Show images* for that message.
 
-Removing an account clears its local mailbox records and requests removal of its saved sign-in credentials. Mail on the provider’s server remains there. Contact suggestions, search index entries, imported events, key material, exported files and backups can remain on your computer. Back up any private keys you need before deleting local data.
+Velora does **not** send any data to us or to third parties. It doesn't collect analytics, telemetry or crash
+reports, it doesn't show advertising, and it doesn't sell or share data.
 
-You can revoke access separately through [Google Account connections](https://myaccount.google.com/connections) or [Microsoft account permissions](https://account.live.com/consent/Manage). For a managed work or school account, contact your administrator.
+## 3. Google user data
 
-## Support
+Velora's use and transfer of information received from Google APIs follows the
+[Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy),
+including the Limited Use requirements. In particular:
 
-Public GitHub issues can be read by anyone. For privacy questions, contact [vlada87ilic@hotmail.com](mailto:vlada87ilic@hotmail.com). Use fictional examples and leave out account credentials, message contents and calendar links.
+- Google user data (mail and calendar events) is used only to provide the email and calendar features you see in
+  the app, on your device.
+- It is not transferred to anyone except as needed to provide those features at your request (for example,
+  sending a mail or a meeting reply). It is not used for advertising.
+- No human reads it. It is not used to train AI or machine learning models.
+
+## 4. Storage and security
+
+- **Encryption:** everything the app stores is in a SQLCipher database encrypted with AES-256.
+  - By default, the database key is kept in your operating system's protected keychain (Windows Credential
+    Manager, macOS Keychain or Linux Secret Service).
+  - With the optional **master password**, the key is locked with your password (Argon2id) and isn't stored in the
+    keychain. The app then locks after inactivity and when the computer sleeps.
+- **Connections:** all connections to providers use TLS. Certificates are verified.
+- **Mail display:** messages are shown in an isolated, script-free view, and remote content is blocked by default.
+- **Calendar import:** importing from Thunderbird reads a temporary copy of Thunderbird's calendar file on your
+  device. Nothing is changed in Thunderbird.
+
+## 5. Your choices and control
+
+- **Remove an account** (Settings → the account → Remove) to delete its mail and sign-in from the app.
+- **Disconnect a calendar** (Settings → Calendar) to stop calendar access and delete its events from the app.
+- **Revoke access** at any time:
+  - Google: [myaccount.google.com/permissions](https://myaccount.google.com/permissions);
+  - Microsoft: [account.live.com/consent/Manage](https://account.live.com/consent/Manage), or your organization's
+    portal.
+- **Delete everything:** uninstall Velora, then delete the folder `%APPDATA%\app.veloramail.desktop` on Windows.
+  With a master password, *Start over* on the unlock screen deletes all local data.
+- **Forgotten master password:** there is no recovery. That is how the encryption protects you.
+
+## 6. Children
+
+Velora is a general-purpose email client and isn't directed at children under 13 (or the minimum age in your
+country).
+
+## 7. Changes
+
+We will publish changes to this policy in this repository with a new effective date. Significant changes will be
+mentioned in the release notes.
+
+## 8. Contact
+
+Questions about privacy: **vlada87ilic@hotmail.com**.
