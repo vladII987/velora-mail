@@ -44,4 +44,13 @@ That's so reminders and new-mail notifications keep coming. Quit it from the ico
 turn this off in **Settings → General → Keep running in the background**.
 
 ### Where does Velora store its data?
-On Windows, in `%APPDATA%\app.veloramail.desktop`. Everything there is encrypted.
+On Windows, in `%APPDATA%\app.veloramail.desktop`; on Linux, in `~/.local/share/app.veloramail.desktop`. Everything
+there is encrypted.
+
+### Linux: Velora asks for a master password at the first start
+Velora keeps its database key in the system keyring (GNOME Keyring, KWallet or another Secret Service). If none is
+running, it asks for a master password instead. Install and unlock a keyring to open Velora without one.
+
+### Linux: "GLIBC_2.39 not found"
+The packages need a 2024-or-newer distribution (glibc 2.39+), such as Ubuntu 24.04, Debian 13, Fedora 40 or
+openSUSE Tumbleweed.

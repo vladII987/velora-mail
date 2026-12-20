@@ -75,7 +75,8 @@ including the Limited Use requirements. In particular:
   - Google: [myaccount.google.com/permissions](https://myaccount.google.com/permissions);
   - Microsoft: [account.live.com/consent/Manage](https://account.live.com/consent/Manage), or your organization's
     portal.
-- **Delete everything:** uninstall Velora, then delete the folder `%APPDATA%\app.veloramail.desktop` on Windows.
+- **Delete everything:** uninstall Velora, then delete the folder `%APPDATA%\app.veloramail.desktop` on Windows
+  or `~/.local/share/app.veloramail.desktop` on Linux.
   With a master password, *Start over* on the unlock screen deletes all local data.
 - **Forgotten master password:** there is no recovery. That is how the encryption protects you.
 

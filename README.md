@@ -17,8 +17,18 @@ Get the latest installer from **[Releases](https://github.com/vladII987/velora-m
 | Platform | File |
 |---|---|
 | Windows 10 / 11 (64-bit) | `Velora Mail_<version>_x64-setup.exe` |
+| Ubuntu 24.04+, Debian 13+, Linux Mint 22+ | `Velora Mail_<version>_amd64.deb` |
+| Fedora 40+, openSUSE Tumbleweed, RHEL/Alma 10 | `Velora Mail-<version>-1.x86_64.rpm` |
+| Any other 64-bit Linux (glibc 2.39+) | `Velora Mail_<version>_amd64.AppImage` |
 
-Run the installer and follow the steps. Velora updates by installing a newer release over the old one; your
+On Windows, run the installer and follow the steps.
+
+On Linux:
+- `.deb`: run `sudo apt install ./Velora*.deb`.
+- `.rpm`: run `sudo dnf install ./Velora*.rpm` (on openSUSE, `sudo zypper install ./Velora*.rpm`).
+- AppImage: make the file executable (`chmod +x Velora*.AppImage`) and run it.
+
+Velora needs a keyring service such as GNOME Keyring or KWallet. Without one, it asks for a master password. Velora updates by installing a newer release over the old one; your
 mail, accounts and settings are kept.
 
 > **"Windows protected your PC".** The installer is not code-signed yet, so Windows SmartScreen may warn about an
