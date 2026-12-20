@@ -4,6 +4,17 @@ All notable changes to Velora Mail are listed here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and Velora Mail uses
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.2] - 2026-12-20
+
+### Fixed
+- Drafts are identified by their Message-ID instead of a reusable local number: a draft deleted elsewhere while its
+  editor is open no longer takes the new version with it, and Discard in an old editor can't hit another draft.
+- A save that reached the server but couldn't be finished here no longer leaves a duplicate draft.
+- Discard always reaches the server, also for a draft saved moments ago or while offline; a failed Discard is shown
+  and keeps the editor open.
+- Renaming a folder renames its subfolders too.
+- The one-time cleanup of sign-ins left by removed accounts runs again with exact rules.
+
 ## [1.0.1] - 2026-12-20
 
 ### Fixed
