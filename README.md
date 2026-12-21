@@ -42,6 +42,8 @@ mail, accounts and settings are kept.
   (Gmail, Outlook.com, Hotmail, Microsoft 365).
   - All inboxes in one list, conversations, fast full-text search, folders and subfolders, rules and signatures.
   - Rich text editing and drafts.
+  - **Unread only** with one click, and the keyboard: ↑/↓ move between conversations, **Delete** moves to Trash
+    and opens the next one, **Ctrl+A** selects all, **F5** checks for new mail.
 - **Privacy first.** Remote images are blocked until you allow them. Mail is shown in an isolated, script-free
   view, and links open in your browser.
 - **OpenPGP.** Read and send encrypted, signed mail that works with Thunderbird and other OpenPGP apps, with key
