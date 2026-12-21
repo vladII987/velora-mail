@@ -4,6 +4,14 @@ All notable changes to Velora Mail are listed here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and Velora Mail uses
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.0] - 2026-12-21
+
+### Added
+- Click *N unread* above the message list to show only unread conversations; click again to show all. It finds
+  every unread conversation in the folder, not only the ones already loaded.
+- The Up and Down arrow keys open the conversation above or below.
+- The Delete key moves the selected conversations, or the open one, to Trash and opens the next one.
+
 ## [1.0.2] - 2026-12-20
 
 ### Fixed
