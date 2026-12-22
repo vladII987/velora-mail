@@ -60,6 +60,11 @@ version over the old one.
   - Create **meetings** (with a Google Meet or Teams link) and **events**, and import calendars from
     Thunderbird or `.ics` files.
 - **Reminders** above the clock, with Join, Dismiss and Snooze, Outlook-style. Velora keeps running in the tray.
+- **Google Drive and OneDrive.** Connect the drive that belongs to your Google or Microsoft account.
+  - Browse, upload, download, rename, move, copy, share and trash files and folders next to your mail.
+  - Right-click a file and choose **Add as attachment**, or save a received attachment to a drive.
+- **Document preview.** Open PDF, Word (`.docx`), Excel (`.xls`, `.xlsx`), LibreOffice Calc (`.ods`), CSV, text and
+  image files from mail or a drive. Previews are read-only and rendered on your computer.
 - **Encrypted storage.**
   - Everything Velora stores is encrypted with AES-256 (SQLCipher): mail, the search index, contacts, the
     calendar and sign-ins.
@@ -72,6 +77,7 @@ version over the old one.
    enter your address and password (or app password) and Velora fills in the server settings it knows.
 3. Optional:
    - **Settings → Calendar → Connect calendar** for Google or Microsoft calendars.
+   - **Connect to Google Drive** or **Connect to OneDrive** under **All inboxes**.
    - **Settings → Privacy & Security** for a master password.
 
 Help with common questions (SmartScreen, the Google "unverified app" screen, enabling IMAP in Outlook) is in

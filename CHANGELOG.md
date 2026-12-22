@@ -4,6 +4,17 @@ All notable changes to Velora Mail are listed here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and Velora Mail uses
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.6] - 2026-12-22
+
+### Added
+- Google Drive and OneDrive next to your mail: browse, upload (also by drag and drop), download files and whole
+  folders, create folders, rename, move, copy, share and move to trash. Each drive is connected separately and only
+  when you choose.
+- *Add as attachment* on any drive file, and *Save to drive* on received attachments.
+- Read-only previews of PDF, DOCX, XLS, XLSX, ODS, CSV, text and image files from mail and drives, rendered on your
+  computer. PDF previews include search, zoom and printing.
+- *Open externally* saves a copy of an attachment and opens it in your default app.
+
 ## [1.1.1] - 2026-12-22
 
 ### Added
@@ -84,5 +95,6 @@ First public release.
 ## Before 1.0.0
 Internal test builds 0.1.0–0.1.19 (December 2026). Installing 1.0.0 over any of them keeps your data.
 
+[1.2.6]: https://github.com/vladII987/velora-mail/releases/tag/v1.2.6
 [1.1.1]: https://github.com/vladII987/velora-mail/releases/tag/v1.1.1
 [1.0.0]: https://github.com/vladII987/velora-mail/releases/tag/v1.0.0

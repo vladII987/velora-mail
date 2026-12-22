@@ -33,8 +33,18 @@ permissive option: MIT or Apache-2.0 (for `self_cell`, Apache-2.0).
 | @tiptap/pm | 3.35.2 | MIT |
 | @tiptap/react | 3.35.2 | MIT |
 | @tiptap/starter-kit | 3.35.2 | MIT |
+| docx-preview | 0.4.1 | Apache-2.0 |
+| immediate | 3.0.6 | MIT |
+| jszip | 3.10.1 | MIT OR GPL-3.0-or-later |
+| lie | 3.3.0 | MIT |
+| pako | 1.0.11 | MIT AND Zlib |
+| papaparse | 5.7.2 | MIT |
+| pdfjs-dist | 5.6.205 | Apache-2.0 |
 | react | 19.3.1 | MIT |
 | react-dom | 19.3.1 | MIT |
+| readable-stream | 2.3.8 | MIT |
+| setimmediate | 1.0.5 | MIT |
+| xlsx (SheetJS) | 0.20.3 | Apache-2.0 |
 
 ## Rust crates
 

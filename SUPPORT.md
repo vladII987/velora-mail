@@ -30,6 +30,10 @@ Velora Mail.
 Many providers (Yahoo, iCloud, and Gmail without *Sign in with Google*) need an **app password** when two-step
 verification is on. Create one in your provider's security settings and use it instead of your normal password.
 
+### Why can't I preview a document?
+Previews are limited to 25 MiB, or 16 MiB for spreadsheets, and password-protected files aren't supported. The older
+`.doc` format and LibreOffice Writer (`.odt`) have no preview yet. Download the file and open it in its own app.
+
 ### My Google calendar says "Google Calendar API has not been used in project …"
 This message is for whoever builds Velora; users of the official release shouldn't see it. If you do, please
 [open an issue](https://github.com/vladII987/velora-mail/issues).

@@ -8,8 +8,8 @@ explains what data the app handles, where it goes, and how it's protected.
 **In short:**
 - Velora runs on your computer and has no servers of its own.
 - Your mail, calendar and sign-ins never come to us.
-- They are stored encrypted on your device, and they leave it only to go to the mail and calendar providers you
-  choose.
+- They are stored encrypted on your device, and they leave it only to go to the mail, calendar and drive providers
+  you choose.
 
 ## 1. Data the app handles
 
@@ -21,9 +21,12 @@ explains what data the app handles, where it goes, and how it's protected.
 | Calendar events (title, time, place, meeting link, organizer, attendees, notes) | Calendar, agenda and reminders | Your device, encrypted database |
 | Account settings, signatures and rules | So the app works the way you set it up | Your device, encrypted database |
 | Mail passwords and Google/Microsoft sign-in tokens | To connect to your accounts | Your device, encrypted database |
+| Google Drive and OneDrive file lists and storage usage, if you connect a drive | To browse and manage your files | Memory only, while the app is open |
 | OpenPGP keys | Encrypted and signed mail | Your device, encrypted key store |
 
-Attachments are downloaded from your mail server when you open or save them; they are not stored by the app.
+Attachments and drive files are downloaded when you preview, attach or save them. The app holds them in memory and
+writes them to disk only where you choose to save them. *Open externally* saves such a copy and opens it in your
+default app; for an encrypted message that copy is decrypted.
 
 ## 2. Where data goes
 
@@ -33,10 +36,16 @@ Velora connects only to:
 - **Google**, when you use *Sign in with Google* or connect a Google calendar.
   - Sign-in goes through Google's own page in your browser.
   - Scopes requested: `https://mail.google.com/` (mail), `https://www.googleapis.com/auth/calendar.events`
-    (calendar, only after you choose *Connect calendar*), and `openid email profile`.
-- **Microsoft**, when you use *Sign in with Microsoft* or connect a Microsoft calendar.
+    (calendar, only after you choose *Connect calendar*), `https://www.googleapis.com/auth/drive` (Google Drive,
+    starting with version 1.2.6 and only after you choose *Connect to Google Drive*), and `openid email profile`.
+- **Microsoft**, when you use *Sign in with Microsoft* or connect a Microsoft calendar or OneDrive.
   - Scopes requested: `IMAP.AccessAsUser.All`, `SMTP.Send` (mail), `Calendars.ReadWrite` on Microsoft Graph
-    (calendar, only after you choose *Connect calendar*), and `offline_access openid email profile`.
+    (calendar, only after you choose *Connect calendar*), `Files.ReadWrite` on Microsoft Graph (OneDrive, starting
+    with version 1.2.6 and only after you choose *Connect to OneDrive*), and `offline_access openid email profile`.
+- **Your connected drives.** These permissions allow reading and changing your files, but the app does so only when
+  you act: open a folder, preview, download, upload, attach, rename, move, copy, share or move to trash. *Share with
+  anyone* creates a link that anyone can open, and asks you first. *Save to drive* uploads the attachment you chose;
+  if the message was encrypted, the uploaded copy is decrypted.
 - **The recipients you send mail to**, and meeting attendees when you answer or send invitations.
 - **Remote images in messages**, only when you choose *Show images* for that message.
 - **GitHub**, starting with version 1.1.1, to check the latest public Velora Mail release at startup, every
@@ -44,6 +53,7 @@ Velora connects only to:
   request identifying Velora Mail, not your installed version, mail or account details. The version comparison
   happens on your device. You can turn off automatic checks in *Settings → General → Software updates*.
   Downloads open in your browser only when you request them.
+  The Microsoft Store edition is updated by the Store and does not make this check.
 
 Velora does **not** send your mail or account details to us or to GitHub. It doesn't collect analytics,
 telemetry or crash reports, show advertising or sell data.
@@ -54,8 +64,8 @@ Velora's use and transfer of information received from Google APIs follows the
 [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy),
 including the Limited Use requirements. In particular:
 
-- Google user data (mail and calendar events) is used only to provide the email and calendar features you see in
-  the app, on your device.
+- Google user data (mail, calendar events and Google Drive files) is used only to provide the email, calendar and
+  drive features you see in the app, on your device.
 - It is not transferred to anyone except as needed to provide those features at your request (for example,
   sending a mail or a meeting reply). It is not used for advertising.
 - No human reads it. It is not used to train AI or machine learning models.
@@ -69,6 +79,7 @@ including the Limited Use requirements. In particular:
     keychain. The app then locks after inactivity and when the computer sleeps.
 - **Connections:** all connections to providers use TLS. Certificates are verified.
 - **Mail display:** messages are shown in an isolated, script-free view, and remote content is blocked by default.
+- **Document previews:** rendered on your device. Documents are not sent to a conversion service, and macros don't run.
 - **Calendar import:** importing from Thunderbird reads a temporary copy of Thunderbird's calendar file on your
   device. Nothing is changed in Thunderbird.
 
@@ -76,6 +87,7 @@ including the Limited Use requirements. In particular:
 
 - **Remove an account** (Settings → the account → Remove) to delete its mail and sign-in from the app.
 - **Disconnect a calendar** (Settings → Calendar) to stop calendar access and delete its events from the app.
+- **Disconnect a drive** (in the drive panel) to delete its sign-in from the app. Your files on the drive stay.
 - **Revoke access** at any time:
   - Google: [myaccount.google.com/permissions](https://myaccount.google.com/permissions);
   - Microsoft: [account.live.com/consent/Manage](https://account.live.com/consent/Manage), or your organization's
