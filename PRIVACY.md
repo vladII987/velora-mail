@@ -52,7 +52,8 @@ Velora connects only to:
   24 hours while running, and when you choose *Check for updates*. GitHub receives your IP address and a
   request identifying Velora Mail, not your installed version, mail or account details. The version comparison
   happens on your device. You can turn off automatic checks in *Settings → General → Software updates*.
-  Downloads open in your browser only when you request them.
+  Updates are downloaded from GitHub only when you request them: by Velora itself when you choose *Update now*
+  (Windows installer and AppImage, from version 1.2.7), otherwise in your browser.
   The Microsoft Store edition is updated by the Store and does not make this check.
 
 Velora does **not** send your mail or account details to us or to GitHub. It doesn't collect analytics,

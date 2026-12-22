@@ -110,7 +110,10 @@ Without a keyring, Velora asks you to set a master password instead.
 ## Update
 
 Choose **Settings → General → Software updates** or repeat section 0 and the instructions for your package.
-Quit Velora before installing. For AppImage, use the new file instead of the previous one.
+Quit Velora before installing.
+
+The AppImage updates itself from 1.2.7 on: choose **Update now** there. The file is replaced in place and keeps its name,
+so it must be in a folder you can write to.
 
 ## Uninstall
 

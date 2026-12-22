@@ -4,6 +4,17 @@ All notable changes to Velora Mail are listed here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and Velora Mail uses
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.7] - 2026-12-22
+
+### Added
+- *Update now* in *Settings → General → Software updates*, for the Windows installer and the AppImage: Velora downloads
+  the new version, checks its signature, installs it and starts again. Later versions can be installed this way;
+  1.2.7 itself is installed by hand once.
+- Before it restarts, Velora saves the message you are writing to Drafts, or asks you if it can't.
+
+### Unchanged
+- DEB, RPM and Flatpak packages are still downloaded in the browser. The Microsoft Store updates its own edition.
+
 ## [1.2.6] - 2026-12-22
 
 ### Added

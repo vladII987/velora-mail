@@ -36,8 +36,12 @@ See **[INSTALL-LINUX.md](INSTALL-LINUX.md)** for terminal commands.
 
 Starting with 1.1.1, Velora checks for updates at startup and every 24 hours while running. Choose **View update**
 or **Later** in the sidebar. **Settings → General → Software updates** lets you check manually or turn off
-automatic checks. Downloads and installation start only when you choose. Quit Velora before installing the new
-version over the old one.
+automatic checks. Downloads and installation start only when you choose.
+
+- **Windows installer and AppImage**, from 1.2.7 on: choose **Update now**. Velora downloads the new version, checks its
+  signature, saves the message you are writing to Drafts, installs the update and starts again.
+- **DEB, RPM and Flatpak**: download the new package, quit Velora and install it over the old version.
+- **Microsoft Store**: the Store updates Velora.
 
 > **"Windows protected your PC".** The installer is not code-signed yet, so Windows SmartScreen may warn about an
 > unknown publisher. Choose **More info → Run anyway**. Download it only from this page.
