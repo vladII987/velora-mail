@@ -16,10 +16,11 @@ Get the latest installer from **[Releases](https://github.com/vladII987/velora-m
 
 | Platform | File |
 |---|---|
-| Windows 10 / 11 (64-bit) | `Velora Mail_<version>_x64-setup.exe` |
-| Ubuntu 24.04+, Debian 13+, Linux Mint 22+ | `Velora Mail_<version>_amd64.deb` |
-| Fedora 40+, openSUSE Tumbleweed, RHEL/Alma 10 | `Velora Mail-<version>-1.x86_64.rpm` |
-| Any other 64-bit Linux (glibc 2.39+) | `Velora Mail_<version>_amd64.AppImage` |
+| Windows 10 / 11 (64-bit) | `Velora.Mail_<version>_x64-setup.exe` |
+| Ubuntu 24.04+, Debian 13+, Linux Mint 22+ | `Velora.Mail_<version>_amd64.deb` |
+| Fedora 40+, openSUSE Tumbleweed, RHEL/Alma 10 | `Velora.Mail-<version>-1.x86_64.rpm` |
+| Any other 64-bit Linux (glibc 2.39+) | `Velora.Mail_<version>_amd64.AppImage` |
+| Standalone Flatpak (GNOME 51 runtime) | `Velora-Mail-<version>-x86_64.flatpak` |
 
 On Windows, run the installer and follow the steps.
 
@@ -27,11 +28,16 @@ On Linux:
 - `.deb`: run `sudo apt install ./Velora*.deb`.
 - `.rpm`: run `sudo dnf install ./Velora*.rpm` (on openSUSE, `sudo zypper install ./Velora*.rpm`).
 - AppImage: make the file executable (`chmod +x Velora*.AppImage`) and run it.
+- Flatpak: run `flatpak install --user --bundle --reinstall ./Velora-Mail-*.flatpak` with one bundle in the folder.
 
 Velora needs a keyring service such as GNOME Keyring or KWallet. Without one, it asks for a master password.
 
-Step-by-step terminal commands for every distribution are in **[INSTALL-LINUX.md](INSTALL-LINUX.md)**. Velora updates by installing a newer release over the old one; your
-mail, accounts and settings are kept.
+See **[INSTALL-LINUX.md](INSTALL-LINUX.md)** for terminal commands.
+
+Starting with 1.1.1, Velora checks for updates at startup and every 24 hours while running. Choose **View update**
+or **Later** in the sidebar. **Settings → General → Software updates** lets you check manually or turn off
+automatic checks. Downloads and installation start only when you choose. Quit Velora before installing the new
+version over the old one.
 
 > **"Windows protected your PC".** The installer is not code-signed yet, so Windows SmartScreen may warn about an
 > unknown publisher. Choose **More info → Run anyway**. Download it only from this page.
@@ -73,8 +79,7 @@ Help with common questions (SmartScreen, the Google "unverified app" screen, ena
 
 ## Privacy and security
 
-- Velora Mail talks only to your mail providers, and to Google or Microsoft when you sign in or connect a
-  calendar.
+- Update checks contact GitHub without sending your mail, account details or installed version.
 - There is no Velora server, no telemetry and no advertising.
 - Mail, sign-ins and settings are stored on your computer in an encrypted database.
 

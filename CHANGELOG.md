@@ -4,6 +4,18 @@ All notable changes to Velora Mail are listed here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and Velora Mail uses
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.1] - 2026-12-22
+
+### Added
+- Sidebar notifications for new releases. Check manually or disable automatic checks in
+  *Settings → General → Software updates*. Nothing downloads or installs automatically.
+- A standalone Flatpak for x86-64 Linux using the GNOME 51 runtime.
+
+### Fixed
+- Velora starts on Linux without the AppIndicator tray library. Without a tray, minimize the window
+  to keep notifications and reminders running; closing it quits the app.
+- Launching Velora again brings the existing window forward.
+
 ## [1.1.0] - 2026-12-21
 
 ### Added
@@ -72,4 +84,5 @@ First public release.
 ## Before 1.0.0
 Internal test builds 0.1.0–0.1.19 (December 2026). Installing 1.0.0 over any of them keeps your data.
 
+[1.1.1]: https://github.com/vladII987/velora-mail/releases/tag/v1.1.1
 [1.0.0]: https://github.com/vladII987/velora-mail/releases/tag/v1.0.0

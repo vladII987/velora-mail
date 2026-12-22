@@ -1,6 +1,6 @@
 # Velora Mail Privacy Policy
 
-Effective 20 December 2026 · Applies to Velora Mail 1.0.0 and later
+Effective 22 December 2026 · Applies to Velora Mail 1.0.0 and later
 
 Velora Mail ("Velora", "the app") is a desktop email and calendar client made by Vladimir Ilic ("we"). This policy
 explains what data the app handles, where it goes, and how it's protected.
@@ -39,9 +39,14 @@ Velora connects only to:
     (calendar, only after you choose *Connect calendar*), and `offline_access openid email profile`.
 - **The recipients you send mail to**, and meeting attendees when you answer or send invitations.
 - **Remote images in messages**, only when you choose *Show images* for that message.
+- **GitHub**, starting with version 1.1.1, to check the latest public Velora Mail release at startup, every
+  24 hours while running, and when you choose *Check for updates*. GitHub receives your IP address and a
+  request identifying Velora Mail, not your installed version, mail or account details. The version comparison
+  happens on your device. You can turn off automatic checks in *Settings → General → Software updates*.
+  Downloads open in your browser only when you request them.
 
-Velora does **not** send any data to us or to third parties. It doesn't collect analytics, telemetry or crash
-reports, it doesn't show advertising, and it doesn't sell or share data.
+Velora does **not** send your mail or account details to us or to GitHub. It doesn't collect analytics,
+telemetry or crash reports, show advertising or sell data.
 
 ## 3. Google user data
 

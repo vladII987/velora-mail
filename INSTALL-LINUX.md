@@ -20,7 +20,7 @@ BASE="https://github.com/vladII987/velora-mail/releases/download/v$VERSION"
 echo "Velora Mail $VERSION"
 ```
 
-Or pick a version yourself: `VERSION=1.1.0` and then the same `BASE=` line.
+Or pick a version yourself: `VERSION=1.1.1` and then the same `BASE=` line.
 
 Run the commands of one section below in the same terminal, so `VERSION` and `BASE` are still set.
 
@@ -29,7 +29,7 @@ Run the commands of one section below in the same terminal, so `VERSION` and `BA
 ```bash
 cd /tmp
 curl -LO "$BASE/Velora.Mail_${VERSION}_amd64.deb"
-sha256sum "Velora.Mail_${VERSION}_amd64.deb"     # compare with the release notes
+sha256sum "Velora.Mail_${VERSION}_amd64.deb"     # compare with the checksum file
 sudo apt update
 sudo apt install "./Velora.Mail_${VERSION}_amd64.deb"
 ```
@@ -39,7 +39,7 @@ sudo apt install "./Velora.Mail_${VERSION}_amd64.deb"
 ```bash
 cd /tmp
 curl -LO "$BASE/Velora.Mail-${VERSION}-1.x86_64.rpm"
-sha256sum "Velora.Mail-${VERSION}-1.x86_64.rpm"   # compare with the release notes
+sha256sum "Velora.Mail-${VERSION}-1.x86_64.rpm"   # compare with the checksum file
 sudo dnf install "./Velora.Mail-${VERSION}-1.x86_64.rpm"
 ```
 
@@ -48,7 +48,7 @@ sudo dnf install "./Velora.Mail-${VERSION}-1.x86_64.rpm"
 ```bash
 cd /tmp
 curl -LO "$BASE/Velora.Mail-${VERSION}-1.x86_64.rpm"
-sha256sum "Velora.Mail-${VERSION}-1.x86_64.rpm"   # compare with the release notes
+sha256sum "Velora.Mail-${VERSION}-1.x86_64.rpm"   # compare with the checksum file
 sudo zypper --no-gpg-checks install "./Velora.Mail-${VERSION}-1.x86_64.rpm"
 ```
 
@@ -60,7 +60,7 @@ zypper reports a missing WebKit dependency, use the AppImage (section 4).
 ```bash
 mkdir -p ~/Applications && cd ~/Applications
 curl -LO "$BASE/Velora.Mail_${VERSION}_amd64.AppImage"
-sha256sum "Velora.Mail_${VERSION}_amd64.AppImage"  # compare with the release notes
+sha256sum "Velora.Mail_${VERSION}_amd64.AppImage"  # compare with the checksum file
 chmod +x "Velora.Mail_${VERSION}_amd64.AppImage"
 ./"Velora.Mail_${VERSION}_amd64.AppImage"
 ```
@@ -71,6 +71,22 @@ AppImages need FUSE 2. If the AppImage doesn't start, install it:
 sudo apt install libfuse2t64      # Ubuntu 24.04+ / Debian 13
 sudo dnf install fuse-libs        # Fedora
 sudo pacman -S fuse2              # Arch / Manjaro
+```
+
+## 5. Standalone Flatpak (x86-64)
+
+This is a direct download, not a Flathub listing. You need Flatpak and access to the GNOME 51 runtime.
+
+```bash
+curl -fLO "$BASE/Velora-Mail-${VERSION}-x86_64.flatpak"
+curl -fLO "$BASE/SHA256SUMS-${VERSION}.txt"
+sha256sum --ignore-missing -c "SHA256SUMS-${VERSION}.txt"
+```
+
+Check that the Flatpak shows `OK`, then install as your desktop user:
+
+```bash
+flatpak install --user --bundle --reinstall "./Velora-Mail-${VERSION}-x86_64.flatpak"
 ```
 
 ## Start Velora
@@ -93,7 +109,8 @@ Without a keyring, Velora asks you to set a master password instead.
 
 ## Update
 
-Run the same section again. The new version replaces the old one and keeps your mail, accounts and settings.
+Choose **Settings → General → Software updates** or repeat section 0 and the instructions for your package.
+Quit Velora before installing. For AppImage, use the new file instead of the previous one.
 
 ## Uninstall
 
@@ -113,7 +130,7 @@ rm -rf ~/.local/share/app.veloramail.desktop ~/.config/app.veloramail.desktop
 
 ## Checksums
 
-The SHA-256 of every file is in the release notes:
+Starting with 1.1.1, download `SHA256SUMS-<version>.txt` alongside the package. For earlier versions, see the release notes:
 [github.com/vladII987/velora-mail/releases](https://github.com/vladII987/velora-mail/releases).
 
 ## Problems
