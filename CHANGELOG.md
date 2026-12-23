@@ -4,6 +4,16 @@ All notable changes to Velora Mail are listed here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and Velora Mail uses
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.4.0] - 2026-12-23
+
+### Added
+- *Create backup* in *Settings → General*: one file with your accounts, sign-ins, OpenPGP keys, rules, contacts,
+  settings, calendar items kept in Velora and drafts with their attachments, encrypted with a password you choose.
+  Mail is not in it: it is downloaded from the server again.
+- *Restore*, in Settings and on the first screen of a new Velora. It shows what the file holds before anything changes,
+  and moves the data that was there to a separate folder. A wrong password or a damaged file changes nothing.
+- With a master password, Velora asks for it before creating or restoring a backup.
+
 ## [1.3.0] - 2026-12-23
 
 ### Added

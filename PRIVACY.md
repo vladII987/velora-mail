@@ -17,6 +17,7 @@ explains what data the app handles, where it goes, and how it's protected.
 |---|---|---|
 | Email messages, folders and attachments list | To show, search and organize your mail | Your device, encrypted database |
 | Drafts and messages waiting to be sent, with copies of their attachments | So nothing you write is lost, and so it can be sent later | Your device, encrypted database |
+| A backup file, only when you create one: accounts, sign-ins, encryption keys, rules, contacts, settings, drafts | To move Velora to another computer | Where you save it, encrypted with your own password |
 | Search index of your mail | Fast search | Your device, encrypted database |
 | Contacts (addresses you wrote to or received from) | Address suggestions | Your device, encrypted database |
 | Calendar events (title, time, place, meeting link, organizer, attendees, notes) | Calendar, agenda and reminders | Your device, encrypted database |
