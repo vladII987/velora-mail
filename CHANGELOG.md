@@ -4,6 +4,20 @@ All notable changes to Velora Mail are listed here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and Velora Mail uses
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.5.0] - 2026-12-23
+
+### Added
+- *Send later*, the arrow next to Send: tomorrow morning, Monday morning, or a date and time you pick, up to a year ahead.
+  Scheduled messages wait in *Unsent*, where you can send them now, edit them, change the time or delete them.
+- *Start Velora Mail when I sign in*, in *Settings → General → Background*. It is off until you turn it on, and starts
+  Velora next to the clock. The Flatpak doesn't have it.
+
+### Changed
+- Restoring a backup asks you to send or delete the messages waiting in Unsent first.
+
+### Fixed
+- The packages named the MIT license by mistake. Velora Mail is, as before, under the Velora Mail License.
+
 ## [1.4.0] - 2026-12-23
 
 ### Added

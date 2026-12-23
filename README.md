@@ -51,7 +51,7 @@ automatic checks. Downloads and installation start only when you choose.
 - **Mail.** Any IMAP/SMTP account, plus **Sign in with Google** and **Sign in with Microsoft**
   (Gmail, Outlook.com, Hotmail, Microsoft 365).
   - All inboxes in one list, conversations, fast full-text search, folders and subfolders, rules and signatures.
-  - Rich text editing, drafts and Undo Send. Without a connection, messages wait and leave later.
+  - Rich text editing, drafts, Undo Send and scheduled send. Without a connection, messages wait and leave later.
   - **Unread only** with one click, and the keyboard: ↑/↓ move between conversations, **Delete** moves to Trash
     and opens the next one, **Ctrl+A** selects all, **F5** checks for new mail.
 - **Privacy first.** Remote images are blocked until you allow them. Mail is shown in an isolated, script-free
