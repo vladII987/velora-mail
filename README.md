@@ -39,7 +39,7 @@ or **Later** in the sidebar. **Settings → General → Software updates** lets 
 automatic checks. Downloads and installation start only when you choose.
 
 - **Windows installer and AppImage**, from 1.2.7 on: choose **Update now**. Velora downloads the new version, checks its
-  signature, saves the message you are writing to Drafts, installs the update and starts again.
+  signature, saves the message you are writing, installs the update and starts again.
 - **DEB, RPM and Flatpak**: download the new package, quit Velora and install it over the old version.
 - **Microsoft Store**: the Store updates Velora.
 
@@ -51,7 +51,7 @@ automatic checks. Downloads and installation start only when you choose.
 - **Mail.** Any IMAP/SMTP account, plus **Sign in with Google** and **Sign in with Microsoft**
   (Gmail, Outlook.com, Hotmail, Microsoft 365).
   - All inboxes in one list, conversations, fast full-text search, folders and subfolders, rules and signatures.
-  - Rich text editing and drafts.
+  - Rich text editing, drafts and Undo Send. Without a connection, messages wait and leave later.
   - **Unread only** with one click, and the keyboard: ↑/↓ move between conversations, **Delete** moves to Trash
     and opens the next one, **Ctrl+A** selects all, **F5** checks for new mail.
 - **Privacy first.** Remote images are blocked until you allow them. Mail is shown in an isolated, script-free

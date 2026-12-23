@@ -4,6 +4,26 @@ All notable changes to Velora Mail are listed here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and Velora Mail uses
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.3.0] - 2026-12-23
+
+### Added
+- *Undo* after Send: a message waits 10 seconds, and Undo brings it back with its text, attachments and recipients.
+- *Unsent*: without a connection, or while the server isn't responding, a message waits and leaves by itself later, also
+  after a restart. If the server refuses it, Velora says why and lets you edit it. If the connection breaks at the very
+  end, Velora asks you instead of sending it twice.
+- What you write is kept in the encrypted database on your computer within a second. After a crash it waits in Unsent.
+- Drafts of encrypted messages. They stay on your computer; turning encryption on also removes a readable version saved
+  in Drafts before.
+
+### Changed
+- Attachments are sent as they were when you attached them, also if the file was changed or deleted since.
+- Quitting right after Send lets the message go first, for up to 15 seconds.
+- Removing an account says how many unsent messages are deleted with it.
+- Updated the libraries that clean message HTML and show PDF files.
+
+### Fixed
+- A draft reopened on the same computer has its attachments and the quoted message again.
+
 ## [1.2.7] - 2026-12-22
 
 ### Added
