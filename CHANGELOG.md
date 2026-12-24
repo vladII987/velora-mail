@@ -4,6 +4,26 @@ All notable changes to Velora Mail are listed here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and Velora Mail uses
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.5.2] - 2026-12-24
+
+1.5.1 was not published; its changes are here.
+
+### Added
+- *Copy link* next to *Join* on a meeting in the calendar.
+- If a Microsoft account can't make Teams meetings, the meeting form offers your connected Google account for a Meet link.
+  Velora also tells you when Google or Microsoft made no link.
+
+### Changed
+- New mail is announced as soon as the server reports it. Before, Velora went through Inbox, Sent and Drafts first, which
+  took minutes in a large mailbox.
+- A new meeting needs a connected Google or Microsoft calendar, which makes the video link and sends the invitations.
+  Without one, or with another kind of account, you can still create events.
+
+### Fixed
+- A message that arrived while Velora was checking the mailbox could go unnoticed until the next check.
+- A short loss of network no longer shows an error, and the message about a longer one goes away once mail can be checked.
+- Changing a meeting made before its calendar was connected no longer makes a second copy of it.
+
 ## [1.5.0] - 2026-12-23
 
 ### Added
