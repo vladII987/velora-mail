@@ -4,6 +4,20 @@ All notable changes to Velora Mail are listed here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and Velora Mail uses
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.6.0] - 2026-12-25
+
+### Added
+- Today's meetings are in the message list, among the messages, with a line at the present moment. A click opens the day
+  in the calendar.
+- A star on every message in the list.
+
+### Changed
+- A new look in the light and the dark theme: the message list is a time line with the time of each message at its side.
+- The newest unread message of the day has a large title and its first words. The other messages show the sender and the
+  subject.
+- In the calendar, days with meetings are green and today is orange.
+- A new app icon: a blue V on a light ground.
+
 ## [1.5.2] - 2026-12-24
 
 1.5.1 was not published; its changes are here.
